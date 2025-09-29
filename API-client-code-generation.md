@@ -34,3 +34,12 @@ docker run --rm -v ${PWD}/:/local openapitools/openapi-generator-cli generate \
     -o /local/typescript-sdk \
     --additional-properties=enumClassPrefix=true,generateInterfaces=true,supportDiscriminator=false
 ```
+
+**PHP**:
+```
+docker run --rm -v ${PWD}/:/local openapitools/openapi-generator-cli generate
+     -i https://raw.githubusercontent.com/RDA-DMP-Common/common-madmp-api/refs/heads/init/openapi.yaml     
+     -g php
+     -o /local/php-sdk
+     --additional-properties=packageName=MadmpClient,invokerPackage=MadmpClient,composerVendorName=rda,composerProjectName=madmp-client
+```
